@@ -1,6 +1,6 @@
 {
-  "total_prs": 1317,
-  "total_contributors": 32,
+  "total_prs": 1542,
+  "total_contributors": 35,
   "repos_touched": [
     "crm",
     "ecommerce_integrations",
@@ -77,7 +77,14 @@
   "commit_aliases": {
     "18csa09@karpagamtech.ac.in": "DHINESH00",
     "sudarshan@cliniexperts.com": "sudarsan2001",
-    "navin@macbook.local": "Navin-S-R"
+    "navin@macbook.local": "Navin-S-R",
+    "poovitha@Poovithas-MacBook-Air.local": "Poovetha"
+  },
+  "held_counts": {
+    "Pandiyan5273": {
+      "erpnext": 367,
+      "frappe": 2
+    }
   },
   "contributors": [
     {
@@ -85,9 +92,9 @@
       "name": "Pandiyan P",
       "avatar": "https://avatars.githubusercontent.com/u/171273338?v=4",
       "profile_url": "https://github.com/Pandiyan5273",
-      "total_merged_prs": 359,
+      "total_merged_prs": 369,
       "repos": {
-        "erpnext": 357,
+        "erpnext": 367,
         "frappe": 2
       },
       "summary": "Stock and manufacturing contributor. Focused on warehouse mapping, barcode scanning, UOM handling, and work order improvements. Clean, targeted fixes in stock entry and subassembly workflows.",
@@ -101,17 +108,39 @@
       "name": "Sudharsanan Ashok",
       "avatar": "https://avatars.githubusercontent.com/u/135326972?v=4",
       "profile_url": "https://github.com/Sudharsanan11",
-      "total_merged_prs": 164,
+      "total_merged_prs": 211,
       "repos": {
-        "erpnext": 161,
+        "erpnext": 203,
+        "frappe": 5,
         "hrms": 2,
         "resilient-tech/india-compliance": 1
       },
       "summary": "Manufacturing and stock operations contributor. Work across production plans, work orders, batch quantity calculations, subcontracting orders, and stock reservations. Also contributed to buying workflows and quality inspection.",
       "opened_repos": [
         "erpnext",
+        "frappe",
         "hrms",
         "resilient-tech/india-compliance"
+      ]
+    },
+    {
+      "username": "nareshkannasln",
+      "name": "Nareshkanna S",
+      "avatar": "https://avatars.githubusercontent.com/u/159678797?v=4",
+      "profile_url": "https://github.com/nareshkannasln",
+      "total_merged_prs": 122,
+      "repos": {
+        "erpnext": 27,
+        "frappe": 3,
+        "hrms": 87,
+        "india-payroll": 5
+      },
+      "summary": "HRMS specialist. Contributions across expense claims, salary structure, leave management, gratuity, and attendance. Also built job opening template auto-fetch and improved the salary register report.",
+      "opened_repos": [
+        "erpnext",
+        "frappe",
+        "hrms",
+        "india-payroll"
       ]
     },
     {
@@ -119,11 +148,11 @@
       "name": "Ravibharathi",
       "avatar": "https://avatars.githubusercontent.com/u/131471282?v=4",
       "profile_url": "https://github.com/ravibharathi656",
-      "total_merged_prs": 116,
+      "total_merged_prs": 117,
       "repos": {
         "ecommerce_integrations": 2,
         "education": 1,
-        "erpnext": 97,
+        "erpnext": 98,
         "frappe": 6,
         "hrms": 1,
         "payments": 9
@@ -136,26 +165,6 @@
         "frappe",
         "hrms",
         "payments"
-      ]
-    },
-    {
-      "username": "nareshkannasln",
-      "name": "Nareshkanna S",
-      "avatar": "https://avatars.githubusercontent.com/u/159678797?v=4",
-      "profile_url": "https://github.com/nareshkannasln",
-      "total_merged_prs": 100,
-      "repos": {
-        "erpnext": 24,
-        "frappe": 3,
-        "hrms": 70,
-        "india-payroll": 3
-      },
-      "summary": "HRMS specialist. Contributions across expense claims, salary structure, leave management, gratuity, and attendance. Also built job opening template auto-fetch and improved the salary register report.",
-      "opened_repos": [
-        "erpnext",
-        "frappe",
-        "hrms",
-        "india-payroll"
       ]
     },
     {
@@ -181,12 +190,12 @@
       "name": "Vishnu Priya Baskaran",
       "avatar": "https://avatars.githubusercontent.com/u/145791817?v=4",
       "profile_url": "https://github.com/ervishnucs",
-      "total_merged_prs": 70,
+      "total_merged_prs": 81,
       "repos": {
         "ecommerce_integrations": 2,
-        "erpnext": 65,
+        "erpnext": 75,
         "frappe": 1,
-        "hrms": 1,
+        "hrms": 2,
         "offsite_backups": 1
       },
       "summary": "Accounts and ecommerce contributor. Fixes in payment requests, budget variance reporting, bank reconciliation, and Bootstrap layout handling. Also worked on ecommerce integrations and framework test infrastructure.",
@@ -233,6 +242,36 @@
       ]
     },
     {
+      "username": "Afsalsyed",
+      "name": "Afsal Syed",
+      "avatar": "https://avatars.githubusercontent.com/u/146159709?v=4",
+      "profile_url": "https://github.com/Afsalsyed",
+      "total_merged_prs": 43,
+      "repos": {
+        "erpnext": 42,
+        "frappe": 1
+      },
+      "summary": "Stock and accounts contributor in ERPNext. Fixes across stock entry repost costs, ledger preview rates, job card process loss, warehouse validation, and over-delivery role checks, plus accounts work on repost GL comparison, payment request cancellation, and loyalty points redemption. Also fixed address and contact rendering in Frappe.",
+      "opened_repos": [
+        "erpnext",
+        "frappe"
+      ]
+    },
+    {
+      "username": "Bharathidhasan06",
+      "name": "Bharathidhasan P",
+      "avatar": "https://avatars.githubusercontent.com/u/192625892?v=4",
+      "profile_url": "https://github.com/Bharathidhasan06",
+      "summary": "Stock and HRMS contributor. Fixes in batch quantity calculation and purchase UOM in supplier quotations. Also fixed company filtering in the goal tree and employee assignment permissions.",
+      "repos": {
+        "erpnext": 38,
+        "frappe": 2,
+        "hrms": 2
+      },
+      "opened_repos": [],
+      "total_merged_prs": 42
+    },
+    {
       "username": "Navin-S-R",
       "name": "NaviN",
       "avatar": "https://avatars.githubusercontent.com/u/118178330?v=4",
@@ -269,20 +308,38 @@
       ]
     },
     {
-      "username": "Afsalsyed",
-      "name": "Afsal Syed",
-      "avatar": "https://avatars.githubusercontent.com/u/146159709?v=4",
-      "profile_url": "https://github.com/Afsalsyed",
-      "total_merged_prs": 26,
+      "username": "SowmyaArunachalam",
+      "name": "Sowmya",
+      "avatar": "https://avatars.githubusercontent.com/u/106989392?v=4",
+      "profile_url": "https://github.com/SowmyaArunachalam",
+      "total_merged_prs": 27,
       "repos": {
-        "erpnext": 25,
-        "frappe": 1
+        "ecommerce_integrations": 2,
+        "erpnext": 23,
+        "frappe": 1,
+        "hrms": 1
       },
-      "summary": "Stock and accounts contributor in ERPNext. Fixes across stock entry repost costs, ledger preview rates, job card process loss, warehouse validation, and over-delivery role checks, plus accounts work on repost GL comparison, payment request cancellation, and loyalty points redemption. Also fixed address and contact rendering in Frappe.",
+      "summary": "Versatile contributor across selling, assets, and accounts. Built features like configurable asset depreciation notifications, attendance permissions, and default age ranges in accounts. Fixes across sales orders, material requests, and CI infrastructure.",
       "opened_repos": [
+        "ecommerce_integrations",
         "erpnext",
-        "frappe"
+        "frappe",
+        "hrms"
       ]
+    },
+    {
+      "username": "Bhavathariniya",
+      "name": "Bhavathariniya G",
+      "avatar": "https://avatars.githubusercontent.com/u/117349691?u=18682d8075b397925eaa79a70d0e218e4cfebd66&v=4",
+      "profile_url": "https://github.com/Bhavathariniya",
+      "summary": "Ecommerce integrations contributor. Built Unicommerce features like old-order sync with date ranges, display order numbers, charges as invoice items, and credit note backfill. Also added Shopify OAuth client credentials and fixed invoice PDF handling and state mapping.",
+      "repos": {
+        "ecommerce_integrations": 26
+      },
+      "opened_repos": [
+        "ecommerce_integrations"
+      ],
+      "total_merged_prs": 26
     },
     {
       "username": "Bhavan23",
@@ -307,23 +364,54 @@
       ]
     },
     {
-      "username": "SowmyaArunachalam",
-      "name": "Sowmya",
-      "avatar": "https://avatars.githubusercontent.com/u/106989392?v=4",
-      "profile_url": "https://github.com/SowmyaArunachalam",
-      "total_merged_prs": 25,
+      "username": "manikandan-s-18",
+      "name": "Manikandan S",
+      "avatar": "https://avatars.githubusercontent.com/u/170348455?u=9fdd00b6d9f99be3498de1d935222fce1a0d25a2&v=4",
+      "profile_url": "https://github.com/manikandan-s-18",
+      "summary": "Buying contributor. Added a supplier filter in buying.",
       "repos": {
-        "ecommerce_integrations": 2,
+        "erpnext": 17,
+        "hrms": 6
+      },
+      "opened_repos": [
+        "erpnext"
+      ],
+      "total_merged_prs": 23
+    },
+    {
+      "username": "Poovetha",
+      "name": "Poovetha Sri P",
+      "avatar": "https://avatars.githubusercontent.com/u/184101862?v=4",
+      "profile_url": "https://github.com/Poovetha",
+      "summary": "Accounts and selling contributor. Fixes in subscription billing past end date, credit limits with returned deliveries, billing percentage rounding, and bank transaction reconciliation. Also worked on asset repair cost precision and disassembly quantity tolerance.",
+      "repos": {
         "erpnext": 21,
-        "frappe": 1,
         "hrms": 1
       },
-      "summary": "Versatile contributor across selling, assets, and accounts. Built features like configurable asset depreciation notifications, attendance permissions, and default age ranges in accounts. Fixes across sales orders, material requests, and CI infrastructure.",
       "opened_repos": [
-        "ecommerce_integrations",
+        "erpnext"
+      ],
+      "total_merged_prs": 22
+    },
+    {
+      "username": "rs-rethik",
+      "name": "Rethik M",
+      "avatar": "https://avatars.githubusercontent.com/u/85231069?v=4",
+      "profile_url": "https://github.com/rs-rethik",
+      "total_merged_prs": 21,
+      "repos": {
+        "crm": 1,
+        "erpnext": 12,
+        "frappe": 1,
+        "hrms": 1,
+        "lms": 6
+      },
+      "summary": "Accounts and stock contributor. Built multiselect CC in process statement of accounts, difference posting date for invoice advances. Fixes in expense claim validation, exchange loss/gain, and stock quantity reporting.",
+      "opened_repos": [
+        "crm",
         "erpnext",
-        "frappe",
-        "hrms"
+        "hrms",
+        "lms"
       ]
     },
     {
@@ -339,39 +427,40 @@
       "total_merged_prs": 19
     },
     {
-      "username": "rs-rethik",
-      "name": "Rethik M",
-      "avatar": "https://avatars.githubusercontent.com/u/85231069?v=4",
-      "profile_url": "https://github.com/rs-rethik",
-      "total_merged_prs": 16,
+      "username": "Praveenkumar26-S",
+      "name": "Praveenkumar Sakthivel",
+      "avatar": "https://avatars.githubusercontent.com/u/177598183?u=af22253390c69042d8dd573a0d9b858e07c9df77&v=4",
+      "profile_url": "https://github.com/Praveenkumar26-S",
+      "summary": "Framework, stock and HRMS contributor. Added a company field to Bin, hover support for nested context menu submenus, and a fix in the attendance calendar view.",
       "repos": {
-        "crm": 1,
         "erpnext": 12,
         "frappe": 1,
-        "hrms": 1,
-        "lms": 1
+        "hrms": 5
       },
-      "summary": "Accounts and stock contributor. Built multiselect CC in process statement of accounts, difference posting date for invoice advances. Fixes in expense claim validation, exchange loss/gain, and stock quantity reporting.",
       "opened_repos": [
-        "crm",
         "erpnext",
-        "hrms",
-        "lms"
-      ]
+        "frappe",
+        "hrms"
+      ],
+      "total_merged_prs": 18
     },
     {
-      "username": "Bhavathariniya",
-      "name": "Bhavathariniya G",
-      "avatar": "https://avatars.githubusercontent.com/u/117349691?u=18682d8075b397925eaa79a70d0e218e4cfebd66&v=4",
-      "profile_url": "https://github.com/Bhavathariniya",
-      "summary": "Ecommerce integrations contributor. Built Unicommerce features like old-order sync with date ranges, display order numbers, charges as invoice items, and credit note backfill. Also added Shopify OAuth client credentials and fixed invoice PDF handling and state mapping.",
+      "username": "Dharanidharan2813",
+      "name": "Dharanidharan S",
+      "avatar": "https://avatars.githubusercontent.com/u/176978784?u=c03add53f9b1df342a5c7158cdc9ed7389401729&v=4",
+      "profile_url": "https://github.com/Dharanidharan2813",
+      "summary": "Accounts and stock contributor. Fixes in itemised tax conversion, base grand total rounding, payment entry taxes, journal entry exchange rates, and payment terms fetching. Also added a partially billed status indicator and batch date validations.",
       "repos": {
-        "ecommerce_integrations": 15
+        "erpnext": 13,
+        "frappe": 2,
+        "hrms": 2
       },
       "opened_repos": [
-        "ecommerce_integrations"
+        "erpnext",
+        "frappe",
+        "hrms"
       ],
-      "total_merged_prs": 15
+      "total_merged_prs": 17
     },
     {
       "username": "ssakthivelmurugan",
@@ -389,24 +478,6 @@
         "frappe"
       ],
       "total_merged_prs": 14
-    },
-    {
-      "username": "Dharanidharan2813",
-      "name": "Dharanidharan S",
-      "avatar": "https://avatars.githubusercontent.com/u/176978784?u=c03add53f9b1df342a5c7158cdc9ed7389401729&v=4",
-      "profile_url": "https://github.com/Dharanidharan2813",
-      "summary": "Accounts and stock contributor. Fixes in itemised tax conversion, base grand total rounding, payment entry taxes, journal entry exchange rates, and payment terms fetching. Also added a partially billed status indicator and batch date validations.",
-      "repos": {
-        "erpnext": 11,
-        "frappe": 1,
-        "hrms": 1
-      },
-      "opened_repos": [
-        "erpnext",
-        "frappe",
-        "hrms"
-      ],
-      "total_merged_prs": 13
     },
     {
       "username": "Karuppasamy923",
@@ -429,20 +500,6 @@
       ]
     },
     {
-      "username": "Poovetha",
-      "name": "Poovetha Sri P",
-      "avatar": "https://avatars.githubusercontent.com/u/184101862?v=4",
-      "profile_url": "https://github.com/Poovetha",
-      "summary": "Accounts and selling contributor. Fixes in subscription billing past end date, credit limits with returned deliveries, billing percentage rounding, and bank transaction reconciliation. Also worked on asset repair cost precision and disassembly quantity tolerance.",
-      "repos": {
-        "erpnext": 10
-      },
-      "opened_repos": [
-        "erpnext"
-      ],
-      "total_merged_prs": 10
-    },
-    {
       "username": "Priyashanmugasundaram005",
       "name": "Priya Dharshini S",
       "avatar": "https://avatars.githubusercontent.com/u/177871788?v=4",
@@ -459,6 +516,19 @@
         "hrms",
         "payments"
       ],
+      "total_merged_prs": 10
+    },
+    {
+      "username": "arnesh1419",
+      "name": "Arnesh S",
+      "avatar": "https://avatars.githubusercontent.com/u/136910444?u=605f0223eb634e15148ac357c9057bf9b6e93720&v=4",
+      "profile_url": "https://github.com/arnesh1419",
+      "summary": "Accounts and stock contributor. Fixes in POS change amount, manual discounts without coupons, duplicate assets on sales invoices, and zero-qty validation. Also fixed timesheet totals and purchase receipt submission for stock users.",
+      "repos": {
+        "erpnext": 6,
+        "hrms": 4
+      },
+      "opened_repos": [],
       "total_merged_prs": 10
     },
     {
@@ -480,19 +550,6 @@
         "frappe",
         "hrms"
       ]
-    },
-    {
-      "username": "arnesh1419",
-      "name": "Arnesh S",
-      "avatar": "https://avatars.githubusercontent.com/u/136910444?u=605f0223eb634e15148ac357c9057bf9b6e93720&v=4",
-      "profile_url": "https://github.com/arnesh1419",
-      "summary": "Accounts and stock contributor. Fixes in POS change amount, manual discounts without coupons, duplicate assets on sales invoices, and zero-qty validation. Also fixed timesheet totals and purchase receipt submission for stock users.",
-      "repos": {
-        "erpnext": 6,
-        "hrms": 1
-      },
-      "opened_repos": [],
-      "total_merged_prs": 7
     },
     {
       "username": "DHINESH00",
@@ -539,33 +596,16 @@
       "total_merged_prs": 5
     },
     {
-      "username": "Bharathidhasan06",
-      "name": "Bharathidhasan P",
-      "avatar": "https://avatars.githubusercontent.com/u/192625892?v=4",
-      "profile_url": "https://github.com/Bharathidhasan06",
-      "summary": "Stock and HRMS contributor. Fixes in batch quantity calculation and purchase UOM in supplier quotations. Also fixed company filtering in the goal tree and employee assignment permissions.",
+      "username": "Tarunkumar0601",
+      "name": "Tarun Kumar S A",
+      "avatar": "https://avatars.githubusercontent.com/u/84297452?u=e5747e4cce4321b34a219fd35d7880d30a3f79dd&v=4",
+      "profile_url": "https://github.com/Tarunkumar0601",
+      "summary": "Payments contributor. Secured payment web form submissions.",
       "repos": {
-        "erpnext": 2,
-        "hrms": 2
-      },
-      "opened_repos": [],
-      "total_merged_prs": 4
-    },
-    {
-      "username": "Praveenkumar26-S",
-      "name": "Praveenkumar Sakthivel",
-      "avatar": "https://avatars.githubusercontent.com/u/177598183?u=af22253390c69042d8dd573a0d9b858e07c9df77&v=4",
-      "profile_url": "https://github.com/Praveenkumar26-S",
-      "summary": "Framework, stock and HRMS contributor. Added a company field to Bin, hover support for nested context menu submenus, and a fix in the attendance calendar view.",
-      "repos": {
-        "erpnext": 1,
-        "frappe": 1,
-        "hrms": 1
+        "payments": 3
       },
       "opened_repos": [
-        "erpnext",
-        "frappe",
-        "hrms"
+        "payments"
       ],
       "total_merged_prs": 3
     },
@@ -598,20 +638,6 @@
       ]
     },
     {
-      "username": "manikandan-s-18",
-      "name": "Manikandan S",
-      "avatar": "https://avatars.githubusercontent.com/u/170348455?u=9fdd00b6d9f99be3498de1d935222fce1a0d25a2&v=4",
-      "profile_url": "https://github.com/manikandan-s-18",
-      "summary": "Buying contributor. Added a supplier filter in buying.",
-      "repos": {
-        "erpnext": 1
-      },
-      "opened_repos": [
-        "erpnext"
-      ],
-      "total_merged_prs": 1
-    },
-    {
       "username": "Praveenku-mar",
       "name": "Praveenkumar Dhanasekar",
       "avatar": "https://avatars.githubusercontent.com/u/164200710?u=201b1d6945796876dd82094d8801e1c3f42b0e31&v=4",
@@ -622,17 +648,41 @@
       },
       "opened_repos": [],
       "total_merged_prs": 1
+    },
+    {
+      "username": "monika123-S",
+      "name": "Monika Rajan",
+      "avatar": "https://avatars.githubusercontent.com/u/187047007?u=ae40e40b2df71f4fc5c2b22c4e85c5dd00a12e8f&v=4",
+      "profile_url": "https://github.com/monika123-S",
+      "summary": "Accounts contributor. Fixed the missing description on tax rows added from an item tax template.",
+      "repos": {
+        "erpnext": 1
+      },
+      "opened_repos": [],
+      "total_merged_prs": 1
+    },
+    {
+      "username": "Lokesh-287",
+      "name": "Lokesh-287",
+      "avatar": "https://avatars.githubusercontent.com/u/153483146?v=4",
+      "profile_url": "https://github.com/Lokesh-287",
+      "summary": "Manufacturing contributor. Fixed work order stock reservation for product bundle items.",
+      "repos": {
+        "erpnext": 1
+      },
+      "opened_repos": [],
+      "total_merged_prs": 1
     }
   ],
-  "snapshot_date": "2026-11-12",
+  "snapshot_date": "2026-12-28",
   "methodology": "Public merged pull requests in the specified Frappe ecosystem GitHub repositories, made as part of work at Aerele. Each PR, backports included, is credited to the Aerele engineer who made its first commit. Not a live total or an exhaustive organization-wide count.",
   "open_source": {
     "india-banking": {
-      "stars": 52,
-      "forks": 58
+      "stars": 53,
+      "forks": 60
     },
     "pwa-builder": {
-      "stars": 68,
+      "stars": 71,
       "forks": 44
     },
     "medusa_integration": {
