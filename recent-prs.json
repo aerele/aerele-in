@@ -1,142 +1,142 @@
 [
   {
-    "title": "feat: add option to create production plan from sales order",
-    "repo": "erpnext",
-    "author": "Venkatesh",
-    "url": "https://github.com/frappe/erpnext/pull/53662",
-    "date": "2026-04-16"
-  },
-  {
-    "title": "fix(payment reconciliation): honour user permissions on accounting dimensions",
-    "repo": "erpnext",
-    "author": "NaviN",
-    "url": "https://github.com/frappe/erpnext/pull/55803",
-    "date": "2026-06-23"
-  },
-  {
-    "title": "fix(sales invoice): toggle Get Items From button based on is_return and POS view",
-    "repo": "erpnext",
-    "author": "NaviN",
-    "url": "https://github.com/frappe/erpnext/pull/52594",
-    "date": "2026-04-08"
-  },
-  {
-    "title": "feat(stock): add configurable Stock Delivered But Not Billed (SDBNB) support",
-    "repo": "erpnext",
-    "author": "Kavin",
-    "url": "https://github.com/frappe/erpnext/pull/56070",
-    "date": "2026-07-02"
-  },
-  {
-    "title": "feat: add Stock Delivered But Not Billed (SDBNB) accounting for DN and SI",
-    "repo": "erpnext",
-    "author": "Kavin",
-    "url": "https://github.com/frappe/erpnext/pull/53679",
-    "date": "2026-05-22"
-  },
-  {
-    "title": "fix(stock): keep the picked serial and batch bundle when a putaway rule re-targets or splits a row",
-    "repo": "erpnext",
-    "author": "Sudharsanan Ashok",
-    "url": "https://github.com/frappe/erpnext/pull/64272",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "fix(manufacturing): keep the template row uom on variant bom and work order rows",
-    "repo": "erpnext",
-    "author": "Sudharsanan Ashok",
-    "url": "https://github.com/frappe/erpnext/pull/64340",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "feat(opening invoice creation tool): add project to opening invoice child row",
-    "repo": "erpnext",
-    "author": "Ravibharathi",
-    "url": "https://github.com/frappe/erpnext/pull/54662",
-    "date": "2026-06-23"
-  },
-  {
-    "title": "fix(payment_entry): recompute base amount when exchange rate changes",
-    "repo": "erpnext",
-    "author": "Ravibharathi",
-    "url": "https://github.com/frappe/erpnext/pull/56136",
-    "date": "2026-06-23"
-  },
-  {
-    "title": "fix: update additional salary zero overwrite to remove structure amount",
-    "repo": "hrms",
-    "author": "Nareshkanna S",
-    "url": "https://github.com/frappe/hrms/pull/5336",
-    "date": "2026-10-26"
-  },
-  {
-    "title": "fix: update pwa layout direction for rtl languages",
-    "repo": "hrms",
-    "author": "Nareshkanna S",
-    "url": "https://github.com/frappe/hrms/pull/5433",
-    "date": "2026-10-23"
-  },
-  {
-    "title": "fix(accounts): restore auto reconciliation scheduler registration",
-    "repo": "erpnext",
-    "author": "Vishnu Priya Baskaran",
-    "url": "https://github.com/frappe/erpnext/pull/63568",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "fix(accounts): set paid from/to based on selected company bank account",
-    "repo": "erpnext",
-    "author": "Vishnu Priya Baskaran",
-    "url": "https://github.com/frappe/erpnext/pull/62093",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "fix(accounts): reverse unrecognized deferred revenue on credit notes",
+    "title": "fix(accounts): preserve POS return stock during closing",
     "repo": "erpnext",
     "author": "Pandiyan P",
-    "url": "https://github.com/frappe/erpnext/pull/64259",
-    "date": "2026-11-10"
+    "url": "https://github.com/frappe/erpnext/pull/65784",
+    "date": "2026-11-22"
   },
   {
-    "title": "feat(accounts): allow filtering reports by blank accounting dimensions",
+    "title": "fix(accounts): reduce repeated invoice lookup queries",
     "repo": "erpnext",
     "author": "Pandiyan P",
-    "url": "https://github.com/frappe/erpnext/pull/58681",
-    "date": "2026-11-10"
+    "url": "https://github.com/frappe/erpnext/pull/65679",
+    "date": "2026-11-21"
   },
   {
-    "title": "fix(accounts): allow cross-doctype loyalty points redemption",
+    "title": "fix(stock): include child warehouses in batch-wise balance history closing balances",
+    "repo": "erpnext",
+    "author": "Sudharsanan Ashok",
+    "url": "https://github.com/frappe/erpnext/pull/72498",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix(stock): check batch expiry inside the serial query when auto picking serials",
+    "repo": "erpnext",
+    "author": "Sudharsanan Ashok",
+    "url": "https://github.com/frappe/erpnext/pull/72706",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix: make untranslated strings translatable across modules",
+    "repo": "hrms",
+    "author": "Nareshkanna S",
+    "url": "https://github.com/frappe/hrms/pull/5911",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix: prevent one employee's data from breaking the income tax computation report",
+    "repo": "hrms",
+    "author": "Nareshkanna S",
+    "url": "https://github.com/frappe/hrms/pull/5544",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix(projects): keep project open while a task is unfinished",
+    "repo": "erpnext",
+    "author": "Ravibharathi",
+    "url": "https://github.com/frappe/erpnext/pull/70249",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "fix: let the price list exchange rate be entered after changing the price list",
+    "repo": "erpnext",
+    "author": "Vishnu Priya Baskaran",
+    "url": "https://github.com/frappe/erpnext/pull/72760",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "fix(accounts): build period closing row from rounded profit and loss rows",
+    "repo": "erpnext",
+    "author": "Vishnu Priya Baskaran",
+    "url": "https://github.com/frappe/erpnext/pull/70281",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix: match fixed asset register chart periods by date",
+    "repo": "erpnext",
+    "author": "Kavin",
+    "url": "https://github.com/frappe/erpnext/pull/72388",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix: allow a subcontract return against a closed order",
+    "repo": "erpnext",
+    "author": "Kavin",
+    "url": "https://github.com/frappe/erpnext/pull/72680",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "fix(stock): check batch expiry against the default manufacturing date",
     "repo": "erpnext",
     "author": "Afsal Syed",
-    "url": "https://github.com/frappe/erpnext/pull/62219",
-    "date": "2026-10-26"
+    "url": "https://github.com/frappe/erpnext/pull/72571",
+    "date": "2026-12-22"
   },
   {
-    "title": "fix(accounts): reset foreign currency payment request status on cancellation",
+    "title": "fix(stock): require bundle for zero-qty batch row when stock exists",
     "repo": "erpnext",
     "author": "Afsal Syed",
-    "url": "https://github.com/frappe/erpnext/pull/61664",
-    "date": "2026-10-21"
+    "url": "https://github.com/frappe/erpnext/pull/72387",
+    "date": "2026-12-22"
   },
   {
-    "title": "fix: inverted discount calculation for fixed amount coupons",
+    "title": "fix(shopify): store the shared secret in an encrypted Password field",
+    "repo": "ecommerce_integrations",
+    "author": "Bhavathariniya G",
+    "url": "https://github.com/frappe/ecommerce_integrations/pull/500",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "feat(unicommerce): bill charges as invoice items so the tax on them has a taxable value",
+    "repo": "ecommerce_integrations",
+    "author": "Bhavathariniya G",
+    "url": "https://github.com/frappe/ecommerce_integrations/pull/481",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "fix(assignment): keep unsaved comments when the grade changes",
     "repo": "lms",
     "author": "Rethik M",
-    "url": "https://github.com/frappe/lms/pull/2896",
-    "date": "2026-10-12"
+    "url": "https://github.com/frappe/lms/pull/3601",
+    "date": "2026-12-22"
   },
   {
-    "title": "fix(workflows): show save error on the failing step when a wait has arms",
-    "repo": "crm",
+    "title": "fix(quiz): clear answers when switching away from the last question",
+    "repo": "lms",
     "author": "Rethik M",
-    "url": "https://github.com/frappe/crm/pull/2975",
-    "date": "2026-10-06"
+    "url": "https://github.com/frappe/lms/pull/3594",
+    "date": "2026-12-21"
   },
   {
-    "title": "fix(auto-renewal-token): refresh access token on 401 and retry once so long-running syncs survive token expiry",
-    "repo": "ecommerce_integrations",
-    "author": "Sudarshan",
-    "url": "https://github.com/frappe/ecommerce_integrations/pull/442",
-    "date": "2026-07-08"
+    "title": "fix: allow single-day leave allocation",
+    "repo": "hrms",
+    "author": "Priya Dharshini S",
+    "url": "https://github.com/frappe/hrms/pull/5156",
+    "date": "2026-11-03"
+  },
+  {
+    "title": "fix: align child table header with rows",
+    "repo": "crm",
+    "author": "Priya Dharshini S",
+    "url": "https://github.com/frappe/crm/pull/2929",
+    "date": "2026-09-29"
+  },
+  {
+    "title": "fix: secure payment web form submissions",
+    "repo": "payments",
+    "author": "Tarun Kumar S A",
+    "url": "https://github.com/frappe/payments/pull/308",
+    "date": "2026-11-25"
   }
 ]

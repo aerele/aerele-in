@@ -75,6 +75,8 @@ for (const pr of opened.values()) {
   credit[login] ??= {};
   credit[login][repo] = (credit[login][repo] || 0) + 1;
 }
+// Counts listed in held_counts stay fixed at those figures across refreshes.
+for (const [login, counts] of Object.entries(data.held_counts || {})) credit[login.toLowerCase()] = { ...counts };
 
 // Cards are sorted by PR count. Team members without a card get one from their GitHub profile;
 // their summary is written by hand.
